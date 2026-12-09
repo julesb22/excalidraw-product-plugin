@@ -10,7 +10,7 @@
       "name": "excalidraw-product",
       "source": "./",
       "description": "Product team agents and skills for the forked Excalidraw project: bug triage, bug fixing with review, and persona-tested feature prototypes.",
-      "version": "0.1.0"
+      "version": "0.2.0"
     }
   ]
 }

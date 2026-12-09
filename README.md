@@ -11,6 +11,7 @@ A Claude Code plugin with the product team's agents and skills for the forked Ex
 | `/excalidraw-product:bug-triage` | Reproduces a bug with a failing test (bug-reproducer), then analyzes it (bug-analyst). |
 | `/excalidraw-product:bug-fix` | Fixes a bug (bug-fixer), has the fix reviewed (fix-reviewer), then opens a pull request on the project's origin repository. |
 | `/excalidraw-product:feature-prototype` | Builds a prototype (prototype-builder) and has the teacher persona test it (persona-tester), in up to 3 rounds, recording each run in Notion. |
+| `/excalidraw-product:feature-prioritizer` | Scores feature requests with RICE (rice-scorer), then says GO or NO-GO on the top one (impact-judge), before anyone starts a prototype. |
 
 ### Subagents
 
@@ -22,6 +23,8 @@ A Claude Code plugin with the product team's agents and skills for the forked Ex
 | `fix-reviewer` | Reviews an uncommitted fix and approves it or requests changes. |
 | `prototype-builder` | Builds a feature prototype in the app running at http://localhost:3001. |
 | `persona-tester` | Tests the prototype as the teacher persona and answers YES or NO, with a video. |
+| `rice-scorer` | Scores feature requests with RICE on fixed scales, with a written assumption under every score. |
+| `impact-judge` | Checks the top request's scores against the issue and the code, and says GO or NO-GO. |
 
 ## Install
 
