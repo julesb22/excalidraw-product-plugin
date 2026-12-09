@@ -1,0 +1,16 @@
+{
+  "name": "excalidraw-product-plugin",
+  "description": "The Excalidraw product team's Claude Code plugin.",
+  "owner": {
+    "name": "julesb22",
+    "email": "julesboiteux@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "excalidraw-product",
+      "source": "./",
+      "description": "Product team agents and skills for the forked Excalidraw project: bug triage, bug fixing with review, and persona-tested feature prototypes.",
+      "version": "0.1.0"
+    }
+  ]
+}
