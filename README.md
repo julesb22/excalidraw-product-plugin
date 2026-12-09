@@ -28,7 +28,7 @@ A Claude Code plugin with the product team's agents and skills for the forked Ex
 In Claude Code, opened from the project:
 
 ```
-/plugin marketplace add <github-account>/excalidraw-product-plugin
+/plugin marketplace add julesb22/excalidraw-product-plugin
 /plugin install excalidraw-product@excalidraw-product-plugin
 ```
 
