@@ -1,6 +1,20 @@
 # excalidraw-marketing
 
-The marketing team's Claude Code plugin for the forked Excalidraw project. It has no agents or skills yet.
+The marketing team's Claude Code plugin for the forked Excalidraw project.
+
+## What it contains
+
+### Skills
+
+| Skill | What it does |
+| --- | --- |
+| `/excalidraw-marketing:persona-blog-post-writer` | Writes a draft blog post for the Excalidraw website from the teacher persona's point of view, about a topic, a feature, or a GitHub issue or pull request. Saves it in `blog-drafts/` and never publishes. |
+
+### Prerequisites
+
+- **Notion connector**: to read the persona page "Persona: Clara Weiss (Excalidraw)".
+- **GitHub CLI (`gh`)**: to read issues and pull requests (public ones work without signing in).
+- Run it from the Excalidraw project, so it can check product facts in the code.
 
 ## Install
 

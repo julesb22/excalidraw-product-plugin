@@ -5,7 +5,7 @@ The catalog of Claude Code plugins for the forked Excalidraw project: one plugin
 | Team | Plugin | What it holds |
 | --- | --- | --- |
 | Product | [`excalidraw-product`](plugins/product/) | Bug triage, bug fixing with review, feature prioritization (RICE) and persona-tested prototypes. |
-| Marketing | [`excalidraw-marketing`](plugins/marketing/) | Nothing yet. |
+| Marketing | [`excalidraw-marketing`](plugins/marketing/) | Blog post drafts written from the teacher persona's point of view (`persona-blog-post-writer`). |
 | Sales | [`excalidraw-sales`](plugins/sales/) | Nothing yet. |
 
 ## Install

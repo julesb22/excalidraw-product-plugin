@@ -16,7 +16,7 @@
       "name": "excalidraw-marketing",
       "source": "./plugins/marketing",
       "description": "Marketing team agents and skills for the forked Excalidraw project.",
-      "version": "0.1.0"
+      "version": "0.2.0"
     },
     {
       "name": "excalidraw-sales",
