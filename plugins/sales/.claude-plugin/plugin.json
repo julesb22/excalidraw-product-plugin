@@ -1,0 +1,10 @@
+{
+  "name": "excalidraw-sales",
+  "version": "0.1.0",
+  "description": "Sales team agents and skills for the forked Excalidraw project.",
+  "author": {
+    "name": "julesb22",
+    "email": "julesboiteux@gmail.com"
+  },
+  "license": "LicenseRef-Proprietary"
+}

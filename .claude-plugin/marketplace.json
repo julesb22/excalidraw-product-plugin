@@ -1,6 +1,6 @@
 {
-  "name": "excalidraw-product-plugin",
-  "description": "The Excalidraw product team's Claude Code plugin.",
+  "name": "excalidraw-team-os-plugin",
+  "description": "The Excalidraw Team OS: one Claude Code plugin per team (product, marketing, sales).",
   "owner": {
     "name": "julesb22",
     "email": "julesboiteux@gmail.com"
@@ -8,9 +8,21 @@
   "plugins": [
     {
       "name": "excalidraw-product",
-      "source": "./",
+      "source": "./plugins/product",
       "description": "Product team agents and skills for the forked Excalidraw project: bug triage, bug fixing with review, and persona-tested feature prototypes.",
       "version": "0.2.0"
+    },
+    {
+      "name": "excalidraw-marketing",
+      "source": "./plugins/marketing",
+      "description": "Marketing team agents and skills for the forked Excalidraw project.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "excalidraw-sales",
+      "source": "./plugins/sales",
+      "description": "Sales team agents and skills for the forked Excalidraw project.",
+      "version": "0.1.0"
     }
   ]
 }
